@@ -1,0 +1,7 @@
+task_id,init_state_id,seed,success,steps,seconds,policy_seconds,n_chunks,on_plate_target,on_plate_other,reached_target,reached_other,policy_id,jerk,path,cfg_task_id,cfg_init_state_id,cfg_seed,key
+1,0,0,True,103,9.93,6.43,11,True,False,True,False,fcb2fdc47ecf2871b32c10c3,0.042662981897592545,1.008468508720398,1,0,0,"{""init_state_id"": 0, ""seed"": 0, ""task_id"": 1}"
+1,1,0,False,220,16.67,12.51,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.048171523958444595,1.325411319732666,1,1,0,"{""init_state_id"": 1, ""seed"": 0, ""task_id"": 1}"
+1,2,0,False,220,16.77,12.58,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.0545450858771801,1.3410300016403198,1,2,0,"{""init_state_id"": 2, ""seed"": 0, ""task_id"": 1}"
+2,0,0,False,220,18.28,13.07,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.038369279354810715,0.8874250650405884,2,0,0,"{""init_state_id"": 0, ""seed"": 0, ""task_id"": 2}"
+2,1,0,True,93,8.14,5.87,10,True,False,True,False,fcb2fdc47ecf2871b32c10c3,0.03443968668580055,0.7629683017730713,2,1,0,"{""init_state_id"": 1, ""seed"": 0, ""task_id"": 2}"
+2,2,0,True,84,7.34,5.27,9,True,False,True,False,fcb2fdc47ecf2871b32c10c3,0.044409848749637604,0.7019705772399902,2,2,0,"{""init_state_id"": 2, ""seed"": 0, ""task_id"": 2}"

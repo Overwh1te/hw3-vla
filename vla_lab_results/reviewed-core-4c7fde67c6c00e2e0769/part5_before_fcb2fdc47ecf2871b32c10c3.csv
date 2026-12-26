@@ -1,0 +1,13 @@
+task_id,init_state_id,seed,success,steps,seconds,policy_seconds,n_chunks,on_plate_target,on_plate_other,reached_target,reached_other,policy_id,jerk,path,cfg_task_id,cfg_init_state_id,cfg_seed,key
+1,10,0,False,220,19.45,13.56,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.04420165345072746,1.3038575649261475,1,10,0,"{""init_state_id"": 10, ""seed"": 0, ""task_id"": 1}"
+1,11,0,True,102,9.23,6.68,11,True,False,True,False,fcb2fdc47ecf2871b32c10c3,0.047170527279376984,0.9919354319572449,1,11,0,"{""init_state_id"": 11, ""seed"": 0, ""task_id"": 1}"
+1,12,0,True,102,9.19,6.62,11,True,False,True,False,fcb2fdc47ecf2871b32c10c3,0.06342732906341553,0.9668876528739929,1,12,0,"{""init_state_id"": 12, ""seed"": 0, ""task_id"": 1}"
+1,13,0,False,220,17.56,13.23,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.11022372543811798,1.3356170654296875,1,13,0,"{""init_state_id"": 13, ""seed"": 0, ""task_id"": 1}"
+2,10,0,False,220,18.83,13.19,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.03609290346503258,0.8892716765403748,2,10,0,"{""init_state_id"": 10, ""seed"": 0, ""task_id"": 2}"
+2,11,0,False,220,17.97,13.5,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.03934350982308388,0.9566679000854492,2,11,0,"{""init_state_id"": 11, ""seed"": 0, ""task_id"": 2}"
+2,12,0,True,91,8.57,6.16,10,True,False,True,False,fcb2fdc47ecf2871b32c10c3,0.03945666924118996,0.7589884996414185,2,12,0,"{""init_state_id"": 12, ""seed"": 0, ""task_id"": 2}"
+2,13,0,False,220,18.11,13.46,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.02662150003015995,0.9223890900611877,2,13,0,"{""init_state_id"": 13, ""seed"": 0, ""task_id"": 2}"
+4,10,0,False,220,19.34,13.21,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.04998490959405899,1.1059627532958984,4,10,0,"{""init_state_id"": 10, ""seed"": 0, ""task_id"": 4}"
+4,11,0,False,220,17.89,13.17,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.04693716764450073,1.2574176788330078,4,11,0,"{""init_state_id"": 11, ""seed"": 0, ""task_id"": 4}"
+4,12,0,False,220,17.77,13.14,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.029941370710730553,1.2305908203125,4,12,0,"{""init_state_id"": 12, ""seed"": 0, ""task_id"": 4}"
+4,13,0,False,220,18.15,13.24,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3,0.06878498941659927,1.120052695274353,4,13,0,"{""init_state_id"": 13, ""seed"": 0, ""task_id"": 4}"

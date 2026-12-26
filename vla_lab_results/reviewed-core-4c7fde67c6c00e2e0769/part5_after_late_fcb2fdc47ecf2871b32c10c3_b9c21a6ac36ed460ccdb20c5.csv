@@ -1,0 +1,13 @@
+task_id,init_state_id,seed,success,steps,seconds,policy_seconds,n_chunks,on_plate_target,on_plate_other,reached_target,reached_other,policy_id,jerk,path,cfg_task_id,cfg_init_state_id,cfg_seed,key
+1,10,0,True,105,11.06,7.59,11,True,False,True,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.09040527790784836,0.9953911304473877,1,10,0,"{""init_state_id"": 10, ""seed"": 0, ""task_id"": 1}"
+1,11,0,True,106,9.75,7.4,11,True,False,True,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.08960887044668198,0.9965686202049255,1,11,0,"{""init_state_id"": 11, ""seed"": 0, ""task_id"": 1}"
+1,12,0,False,220,19.0,14.99,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.17856135964393616,1.1892896890640259,1,12,0,"{""init_state_id"": 12, ""seed"": 0, ""task_id"": 1}"
+1,13,0,False,220,18.48,14.57,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.16421464085578918,1.2586593627929688,1,13,0,"{""init_state_id"": 13, ""seed"": 0, ""task_id"": 1}"
+2,10,0,False,220,19.73,14.29,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.08270719647407532,0.9720852971076965,2,10,0,"{""init_state_id"": 10, ""seed"": 0, ""task_id"": 2}"
+2,11,0,False,220,18.37,14.48,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.0868275836110115,0.9682011008262634,2,11,0,"{""init_state_id"": 11, ""seed"": 0, ""task_id"": 2}"
+2,12,0,False,220,18.29,14.42,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.08057382702827454,0.986281156539917,2,12,0,"{""init_state_id"": 12, ""seed"": 0, ""task_id"": 2}"
+2,13,0,False,220,18.17,14.29,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.08037077635526657,0.9982012510299683,2,13,0,"{""init_state_id"": 13, ""seed"": 0, ""task_id"": 2}"
+4,10,0,False,220,20.32,14.37,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.11421490460634232,1.0491658449172974,4,10,0,"{""init_state_id"": 10, ""seed"": 0, ""task_id"": 4}"
+4,11,0,False,220,19.38,14.38,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.17879070341587067,0.4669305086135864,4,11,0,"{""init_state_id"": 11, ""seed"": 0, ""task_id"": 4}"
+4,12,0,True,133,12.12,9.15,14,True,False,True,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.09487172961235046,1.1198898553848267,4,12,0,"{""init_state_id"": 12, ""seed"": 0, ""task_id"": 4}"
+4,13,0,False,220,18.66,14.27,22,False,False,False,False,fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5,0.07936268299818039,1.2132283449172974,4,13,0,"{""init_state_id"": 13, ""seed"": 0, ""task_id"": 4}"

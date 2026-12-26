@@ -1,0 +1,33 @@
+{
+  "status": "trained",
+  "strategy": "late",
+  "collected": 18,
+  "successes": 11,
+  "samples": 132,
+  "fit": {
+    "steps": 300,
+    "batch_size": 4,
+    "lr": 0.0001,
+    "seed": 0
+  },
+  "lora": {
+    "r": 8,
+    "alpha": 16.0
+  },
+  "test_tasks": [
+    1,
+    2,
+    4
+  ],
+  "test_inits": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "checkpoint": "lora_late_2b28277aa973de5e1781ea83.pt",
+  "loss_history": "loss_late_2b28277aa973de5e1781ea83.json",
+  "trained_weights": "fcb2fdc47ecf2871b32c10c3_b9c21a6ac36ed460ccdb20c5",
+  "before_rows": 12,
+  "after_rows": 12
+}
